@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](technical-attribution-report_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](technical-attribution-report_fr.md) | 🇬🇧 English Version
 
 # Technical Attribution Report: Operation Blackout
 

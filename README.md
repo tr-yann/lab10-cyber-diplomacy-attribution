@@ -1,4 +1,4 @@
-# Lab 10: Cyber Diplomacy and Incident Attribution
+﻿# Lab 10: Cyber Diplomacy and Incident Attribution
 
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
@@ -14,7 +14,7 @@ A critical infrastructure operator in a European Union member state suffers a de
 ## Repository Structure
 - `01-context/`: The geopolitical crisis scenario.
 - `02-architecture/`: The attribution methodology.
-- `03-implementation/`: The technical attribution report.
+- `03-put in placeation/`: The technical attribution report.
 - `04-operations/`: The diplomatic response playbook.
 - `05-governance/`: Mapping the attack to international law.
 
@@ -39,7 +39,7 @@ Un opérateur d'infrastructure critique dans un État membre de l'Union europée
 ## Structure du Répertoire
 - `01-context/` : Le scénario de crise géopolitique.
 - `02-architecture/` : La méthodologie d'attribution.
-- `03-implementation/` : Le rapport d'attribution technique.
+- `03-put in placeation/` : Le rapport d'attribution technique.
 - `04-operations/` : Le playbook de réponse diplomatique.
 - `05-governance/` : Mapping de l'attaque au droit international.
 

@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](attribution-methodology_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](attribution-methodology_fr.md) | 🇬🇧 English Version
 
 # Attribution Methodology
 

@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](diplomatic-response-playbook_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](diplomatic-response-playbook_en.md) | 🇫🇷 Version Française
 
 # Playbook de Réponse Diplomatique
 

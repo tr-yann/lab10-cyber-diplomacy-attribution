@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](international-law-mapping_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](international-law-mapping_en.md) | 🇫🇷 Version Française
 
 # Mapping du Droit International : Opération Blackout
 

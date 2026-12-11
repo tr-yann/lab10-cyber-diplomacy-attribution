@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](technical-attribution-report_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](technical-attribution-report_en.md) | 🇫🇷 Version Française
 
 # Rapport d'Attribution Technique : Opération Blackout
 
