@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](diplomatic-response-playbook_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](diplomatic-response-playbook_fr.md) | English Version
 
 # Diplomatic Response Playbook
 
@@ -27,3 +27,4 @@ Under the EU Cyber Diplomacy Toolbox, the EU can impose targeted sanctions:
 
 ## 3. De-escalation
 Diplomacy requires leaving a door open. A back-channel communication must be established to ensure the situation does not escalate into a kinetic conflict.
+

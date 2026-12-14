@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](technical-attribution-report_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](technical-attribution-report_fr.md) | English Version
 
 # Technical Attribution Report: Operation Blackout
 
@@ -29,3 +29,4 @@ Based on a convergence of technical evidence, we assess with **High Confidence**
 
 ## 3. Conclusion
 The evidence is not based on a single IP address or a generic malware strain. It is based on a convergence of infrastructure, code, TTPs, and an OPSEC failure. The threshold for diplomatic action has been met.
+

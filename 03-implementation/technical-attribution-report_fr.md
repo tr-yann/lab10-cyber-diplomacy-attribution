@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](technical-attribution-report_en.md) | 🇫🇷 Version Française
+﻿[Read in English](technical-attribution-report_en.md) | Version Française
 
 # Rapport d'Attribution Technique : Opération Blackout
 
@@ -29,3 +29,4 @@ Sur la base d'une convergence de preuves techniques, nous évaluons avec une **C
 
 ## 3. Conclusion
 Les preuves ne reposent pas sur une seule adresse IP ou une souche de malware générique. Elles reposent sur une convergence d'infrastructure, de code, de TTPs et d'une défaillance OPSEC. Le seuil pour une action diplomatique est atteint.
+

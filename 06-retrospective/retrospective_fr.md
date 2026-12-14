@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[Read in English](retrospective_en.md) | Version Française
 
 # Retour d'Expérience : Lab 10
 
@@ -13,3 +13,4 @@
 ## Risques Résiduels
 - **Escalade :** Toute réponse diplomatique (sanctions, expulsions) comporte un risque de représailles. Le playbook doit inclure une stratégie claire de désescalade.
 - **Faux Drapeaux :** Même avec une confiance élevée, il y a toujours un petit risque que les preuves aient été plantées par un tiers pour piéger le Pays X. Le Code de l'Amirauté aide à atténuer cela, mais il n'atteint jamais 100 % de certitude.
+

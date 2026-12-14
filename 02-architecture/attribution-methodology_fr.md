@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](attribution-methodology_en.md) | 🇫🇷 Version Française
+﻿[Read in English](attribution-methodology_en.md) | Version Française
 
 # Méthodologie d'Attribution
 
@@ -35,3 +35,4 @@ Nous construisons notre rapport d'attribution en utilisant quatre piliers techni
 
 ## 4. Le Seuil de Confiance
 Pour que le Ministère des Affaires Étrangères puisse émettre une attribution publique et imposer des sanctions, les preuves techniques doivent atteindre une **Confiance Élevée**. Cela signifie que le Code de l'Amirauté doit être au moins **B2** (Source habituellement fiable, probablement vraie, confirmée par de multiples sources).
+

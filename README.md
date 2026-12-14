@@ -1,6 +1,6 @@
 ﻿# Lab 10: Cyber Diplomacy and Incident Attribution
 
-🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
+English Version (Scroll down for French Version)
 
 ## Business Problem
 A critical infrastructure operator in a European Union member state suffers a devastating ransomware attack that disrupts the national power grid. The technical investigation suggests state-sponsored involvement. The national government and the EU need to attribute the attack, apply international law, and formulate a diplomatic response.
@@ -21,7 +21,7 @@ A critical infrastructure operator in a European Union member state suffers a de
 ---
 
 <details>
-<summary><b>🇫🇷 Cliquez ici pour lire la version française</b></summary>
+<summary><b>Cliquez ici pour lire la version française</b></summary>
 
 <br>
 
@@ -44,6 +44,7 @@ Un opérateur d'infrastructure critique dans un État membre de l'Union europée
 - `05-governance/` : Mapping de l'attaque au droit international.
 
 </details>
+
 
 
 

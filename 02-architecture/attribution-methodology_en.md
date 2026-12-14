@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](attribution-methodology_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](attribution-methodology_fr.md) | English Version
 
 # Attribution Methodology
 
@@ -35,3 +35,4 @@ We build our attribution report using four distinct technical pillars:
 
 ## 4. The Confidence Threshold
 For the Ministry of Foreign Affairs to issue a public attribution and impose sanctions, the technical evidence must reach **High Confidence**. This means the Admiralty Code must be at least **B2** (Usually reliable source, probably true, confirmed by multiple sources).
+

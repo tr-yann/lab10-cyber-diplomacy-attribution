@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](international-law-mapping_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](international-law-mapping_fr.md) | English Version
 
 # International Law Mapping: Operation Blackout
 
@@ -24,3 +24,4 @@ The attack on NordEnergie violates several principles:
 The critical legal question: Does this attack trigger the right to self-defense (Article 51)?
 - **Scale and Effects:** The attack caused 48 hours of blackouts and potentially risked lives. 
 - **Legal Assessment:** If the effects are equivalent to a kinetic armed attack (e.g., destroying a power plant with a bomb), the target state may invoke the right to self-defense. However, most states prefer to use **countermeasures** rather than military force.
+

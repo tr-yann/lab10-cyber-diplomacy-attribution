@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](context_fr.md) | English Version
 
 # Context: The Attribution Crisis
 
@@ -17,3 +17,4 @@ The Ministry of Foreign Affairs cannot act solely on the word of the private com
 1. **Technical to Geopolitical:** A report that explains the technical evidence (malware hashes, infrastructure) and assesses the confidence level of the attribution.
 2. **Legal Precision:** A clear mapping of the attack to the UN Charter, International Humanitarian Law, and the Tallinn Manual.
 3. **Actionable Policy:** A diplomatic playbook that outlines the steps for the EU Joint Diplomatic Response.
+

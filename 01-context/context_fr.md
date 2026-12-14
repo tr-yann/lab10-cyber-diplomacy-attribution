@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[Read in English](context_en.md) | Version Française
 
 # Contexte : La Crise de l'Attribution
 
@@ -17,3 +17,4 @@ Le Ministère des Affaires Étrangères ne peut pas agir uniquement sur la parol
 1. **Du Technique au Géopolitique :** Un rapport qui explique les preuves techniques (hashes de malware, infrastructure) et évalue le niveau de confiance de l'attribution.
 2. **Précision Juridique :** Un mappage clair de l'attaque à la Charte des Nations Unies, au Droit International Humanitaire et au Manuel de Tallinn.
 3. **Politique Actionnable :** Un playbook diplomatique qui décrit les étapes de la Réponse Diplomatique Conjointe de l'UE.
+

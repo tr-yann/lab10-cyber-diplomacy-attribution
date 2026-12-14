@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](retrospective_fr.md) | English Version
 
 # Retrospective: Lab 10
 
@@ -13,3 +13,4 @@
 ## Residual Risks
 - **Escalation:** Any diplomatic response (sanctions, expulsions) carries a risk of retaliation. The playbook must include a clear de-escalation strategy.
 - **False Flags:** Even with high confidence, there is always a small risk that the evidence was planted by a third party to frame Country X. The Admiralty Code helps mitigate this, but it never reaches 100% certainty.
+

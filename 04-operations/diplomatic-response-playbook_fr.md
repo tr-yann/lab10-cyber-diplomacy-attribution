@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](diplomatic-response-playbook_en.md) | 🇫🇷 Version Française
+﻿[Read in English](diplomatic-response-playbook_en.md) | Version Française
 
 # Playbook de Réponse Diplomatique
 
@@ -27,3 +27,4 @@ En vertu de la Boîte à Outils de Cyberdiplomatie de l'UE, l'UE peut imposer de
 
 ## 3. Désescalade
 La diplomatie exige de laisser une porte ouverte. Un canal de communication officieux doit être établi pour s'assurer que la situation ne dégénère pas en conflit cinétique.
+

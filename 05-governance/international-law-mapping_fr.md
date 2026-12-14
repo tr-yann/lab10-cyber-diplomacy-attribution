@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](international-law-mapping_en.md) | 🇫🇷 Version Française
+﻿[Read in English](international-law-mapping_en.md) | Version Française
 
 # Mapping du Droit International : Opération Blackout
 
@@ -24,3 +24,4 @@ L'attaque contre NordEnergie viole plusieurs principes :
 La question juridique critique : Cette attaque déclenche-t-elle le droit à la légitime défense (Article 51) ?
 - **Échelle et Effets :** L'attaque a causé 48 heures de coupures de courant et a potentiellement mis des vies en danger.
 - **Évaluation Juridique :** Si les effets sont équivalents à une attaque armée cinétique (ex: détruire une centrale électrique avec une bombe), l'État cible peut invoquer le droit à la légitime défense. Cependant, la plupart des États préfèrent utiliser des **contre-mesures** plutôt que la force militaire.
+
