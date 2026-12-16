@@ -4,7 +4,7 @@
 
 > This is a fictional exercise. All entities, sources, indicators, events and assessments are invented for training; this document is not an intelligence product and carries no real-world attribution.
 
-**Handling:** FICTIONAL TRAINING SCENARIO — UNCLASSIFIED
+**Handling:** FICTIONAL TRAINING SCENARIO: UNCLASSIFIED
 **Date:** October 15, 2027
 **Subject:** Attribution of the NordEnergie Ransomware Attack
 
