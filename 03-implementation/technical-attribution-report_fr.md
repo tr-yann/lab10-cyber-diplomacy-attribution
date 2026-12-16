@@ -4,7 +4,7 @@
 
 > Exercice fictif. Toutes les entités, sources, indicateurs, événements et évaluations sont inventés à des fins pédagogiques ; ce document n'est pas un produit de renseignement et ne comporte aucune attribution réelle.
 
-**Diffusion :** EXERCICE FICTIF DE FORMATION — NON CLASSIFIÉ
+**Diffusion :** EXERCICE FICTIF DE FORMATION: NON CLASSIFIÉ
 **Date :** 15 octobre 2027
 **Objet :** Attribution de l'attaque par rançongiciel contre NordEnergie
 
