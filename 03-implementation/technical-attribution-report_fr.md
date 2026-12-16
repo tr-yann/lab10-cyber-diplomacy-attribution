@@ -2,12 +2,14 @@
 
 # Rapport d'Attribution Technique : Opération Blackout
 
-**Classification :** SECRET DÉFENSE // RÉSERVÉ AUX DIPLOMATES
+> Exercice fictif. Toutes les entités, sources, indicateurs, événements et évaluations sont inventés à des fins pédagogiques ; ce document n'est pas un produit de renseignement et ne comporte aucune attribution réelle.
+
+**Diffusion :** EXERCICE FICTIF DE FORMATION — NON CLASSIFIÉ
 **Date :** 15 octobre 2027
 **Objet :** Attribution de l'attaque par rançongiciel contre NordEnergie
 
 ## 1. Résumé Exécutif
-Sur la base d'une convergence de preuves techniques, nous évaluons avec une **Confiance Élevée** (Code de l'Amirauté : B2) que l'attaque par rançongiciel contre NordEnergie a été menée par le "Groupe APT 44" (Advanced Persistent Threat Group 44), qui opère comme un proxy pour les services de renseignement du Pays X.
+Dans le cadre de cet exercice fictif, l'hypothèse évaluée est que l'opération pourrait être liée au « Groupe APT 44 ». Le niveau de confiance reste provisoire et dépend de la fiabilité des sources, de la crédibilité des informations, de corroborations indépendantes et de l'exclusion d'hypothèses alternatives plausibles. Un lien technique avec un groupe de menace ne démontre pas, à lui seul, une direction ou une responsabilité étatique.
 
 ## 2. Preuves Techniques
 
@@ -28,5 +30,5 @@ Sur la base d'une convergence de preuves techniques, nous évaluons avec une **C
 - **Confiance :** Élevée. (Source B : Réquisition FAI ; Information 1 : Confirmée).
 
 ## 3. Conclusion
-Les preuves ne reposent pas sur une seule adresse IP ou une souche de malware générique. Elles reposent sur une convergence d'infrastructure, de code, de TTPs et d'une défaillance OPSEC. Le seuil pour une action diplomatique est atteint.
+L'exercice illustre l'évaluation conjointe d'indices liés à l'infrastructure, aux logiciels malveillants, aux TTP et à la sécurité opérationnelle. Avant toute attribution publique ou diplomatique, les analystes doivent valider les artefacts originaux, documenter la chaîne de conservation, examiner les explications alternatives (outils partagés, faux drapeaux), corroborer les sources indépendamment et distinguer l'attribution à un groupe de la responsabilité d'un État. Toute réponse diplomatique nécessite une évaluation juridique et politique distincte ; ce rapport technique ne suffit pas à établir ce seuil.
 
