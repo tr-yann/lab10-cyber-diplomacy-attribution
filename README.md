@@ -45,6 +45,10 @@ Un opérateur d'infrastructure critique dans un État membre de l'Union europée
 
 </details>
 
+## OSINT collection governance / Gouvernance de la collecte OSINT
+
+- [BBOT authorised OSINT workflow (EN/FR)](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/blob/main/docs/BBOT_AUTHORISED_OSINT_EN_FR.md)
+
 ## AI-enabled threat and resilience assurance / Assurance des menaces et de la résilience
 
 - [AI-enabled threat and resilience assurance (EN/FR)](docs/AI_ENABLED_THREAT_RESILIENCE_EN_FR.md)
