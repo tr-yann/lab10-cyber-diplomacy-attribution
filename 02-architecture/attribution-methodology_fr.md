@@ -1,38 +1,38 @@
-﻿[Read in English](attribution-methodology_en.md) | Version Française
+[Read in English](attribution-methodology_en.md) | Version Française
 
-# Méthodologie d'Attribution
+# Méthodologie d'attribution
 
-## 1. Le Défi de l'Attribution Cyber
-Dans le monde physique, un missile laisse un numéro de série. Dans le cyberespace, les attaquants peuvent facilement usurper des adresses IP, utiliser des infrastructures compromises (botnets) et planter de faux drapeaux (ex: laisser du texte russe dans le code malveillant alors qu'ils opèrent en réalité d'ailleurs).
+## 1. Le défi de l'attribution cyber
+Les cyberopérations peuvent recourir à l'usurpation d'adresses, à des infrastructures compromises, à des outils partagés et à des faux pavillons délibérés. Une adresse IP, une famille de logiciels malveillants ou une proximité d'infrastructure ne suffit pas, à elle seule, à identifier un opérateur ni à établir la responsabilité d'un État.
 
-Par conséquent, l'attribution ne peut pas reposer sur un seul Indicateur de Compromission (IOC) technique. Elle doit être basée sur une convergence de preuves.
+L'attribution doit reposer sur la convergence des preuves, en évaluant explicitement leur provenance, la fiabilité des sources, les hypothèses alternatives et les incertitudes.
 
-## 2. Le Code de l'Amirauté (Standard OTAN)
-Pour communiquer les niveaux de confiance aux diplomates et aux dirigeants militaires, nous utilisons le Code de l'Amirauté, qui évalue à la fois la **Source** et l'**Information** :
+## 2. Code de l'Amirauté
+Le Code de l'Amirauté permet de communiquer de manière structurée la fiabilité d'une source et la crédibilité d'une information. Il utilise deux évaluations distinctes :
 
-### Fiabilité de la Source (A à F)
+### Fiabilité de la source (A à F)
 - **A :** Entièrement fiable
 - **B :** Habituellement fiable
 - **C :** Assez fiable
-- **D :** Habituellement pas fiable
+- **D :** Habituellement peu fiable
 - **E :** Non fiable
-- **F :** Fiabilité impossible à juger
+- **F :** Fiabilité impossible à évaluer
 
-### Crédibilité de l'Information (1 à 6)
+### Crédibilité de l'information (1 à 6)
 - **1 :** Confirmée par d'autres sources
 - **2 :** Probablement vraie
 - **3 :** Peut-être vraie
 - **4 :** Douteuse
 - **5 :** Improbable
-- **6 :** Véracité impossible à juger
+- **6 :** Véracité impossible à évaluer
 
-## 3. Les Quatre Piliers de l'Attribution Technique
-Nous construisons notre rapport d'attribution en utilisant quatre piliers techniques distincts :
-1. **Infrastructure :** Analyse des serveurs de Commande et Contrôle (C2). Sont-ils hébergés sur un hébergement "bulletproof" fréquemment utilisé par un acteur étatique spécifique ?
-2. **Code Malveillant :** Analyse du code. Y a-t-il des styles de codage uniques, des méthodes de chiffrement spécifiques ou des artefacts de compilateur qui correspondent à des familles de malwares connues ?
-3. **Tactiques, Techniques et Procédures (TTPs) :** Comment ont-ils attaqué ? (Mapping MITRE ATT&CK). Cela correspond-il au playbook historique de l'APT 44 ?
-4. **Défaillances Opérationnelles (OPSEC) :** Les attaquants ont-ils fait une erreur ? (ex: connexion à un email personnel depuis le serveur C2).
+Une notation telle que B2 constitue une évaluation structurée d'une source et d'une information ; elle ne représente pas un seuil universel ou juridiquement prescrit d'attribution à « haute confiance ».
 
-## 4. Le Seuil de Confiance
-Pour que le Ministère des Affaires Étrangères puisse émettre une attribution publique et imposer des sanctions, les preuves techniques doivent atteindre une **Confiance Élevée**. Cela signifie que le Code de l'Amirauté doit être au moins **B2** (Source habituellement fiable, probablement vraie, confirmée par de multiples sources).
+## 3. Catégories de preuves
+1. **Infrastructure :** hébergement, domaines, certificats, recoupements opérationnels et preuves de compromission. Une infrastructure partagée ou compromise ne doit pas être considérée comme la preuve d'un contrôle commun.
+2. **Logiciels malveillants et outils :** similitudes de code, artefacts de compilation et schémas d'implémentation distinctifs, en tenant compte de la réutilisation et de l'imitation délibérée.
+3. **Tactiques, techniques et procédures :** comparer les comportements observés aux activités documentées, tout en tenant compte de l'imitation, de l'évolution et d'une visibilité incomplète.
+4. **Sécurité opérationnelle et renseignement :** évaluer les erreurs, les schémas d'accès et les renseignements non techniques uniquement lorsque leur provenance et leur fiabilité peuvent être expliquées.
 
+## 4. Confiance et prise de décision
+Ne pas fixer un seuil unique du Code de l'Amirauté en remplacement du jugement analytique. Indiquer le niveau de confiance, les preuves qui le soutiennent, les éléments qui le contredisent, les explications alternatives et les principales lacunes. Une attribution publique, des sanctions ou d'autres réponses étatiques constituent des décisions politiques et juridiques qui nécessitent une analyse plus large, comprenant le renseignement, un avis juridique, la coordination avec les alliés et la proportionnalité.
