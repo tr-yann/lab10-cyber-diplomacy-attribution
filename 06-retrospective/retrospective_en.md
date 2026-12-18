@@ -14,3 +14,6 @@
 - **Escalation:** Any diplomatic response (sanctions, expulsions) carries a risk of retaliation. The playbook must include a clear de-escalation strategy.
 - **False Flags:** Even with high confidence, there is always a small risk that the evidence was planted by a third party to frame Country X. The Admiralty Code helps mitigate this, but it never reaches 100% certainty.
 
+## Evidence and interpretation note
+
+The Admiralty Code structures source and information assessments; it does not establish state attribution or provide a legal threshold for sanctions. The fictional technical report contains invented evidence and must not be presented as intelligence. Any state attribution or restrictive measure requires independent corroboration and separate legal and political assessment.
