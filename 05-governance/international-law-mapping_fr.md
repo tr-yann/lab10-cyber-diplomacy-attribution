@@ -1,27 +1,30 @@
-﻿[Read in English](international-law-mapping_en.md) | Version Française
+[Read in English](international-law-mapping_en.md) | Version Française
 
-# Mapping du Droit International : Opération Blackout
+# Analyse du droit international : Opération Blackout (cas fictif)
 
-## 1. Le Cadre Juridique
-Lorsqu'une cyberopération parrainée par un État se produit, le droit international s'applique. Les deux cadres les plus pertinents sont la Charte des Nations Unies et le Manuel de Tallinn 2.0 (une étude complète sur la façon dont le droit international s'applique aux cyberopérations).
+## 1. Cadre juridique
+Le droit international s'applique aux comportements des États dans le cyberespace. La Charte des Nations Unies lie ses États parties. Le Manuel de Tallinn 2.0 est une étude d'experts non contraignante qui analyse l'application possible du droit international existant aux cyberopérations ; il ne s'agit ni d'un traité ni d'une décision juridictionnelle faisant autorité.
 
-## 2. Violations du Droit International
-L'attaque contre NordEnergie viole plusieurs principes :
+Toute analyse juridique dépend de faits fiables, de l'attribution et du critère juridique applicable. Le scénario n'établit pas la responsabilité d'un État.
 
-### A. Souveraineté (Charte de l'ONU & Règle 4 de Tallinn)
-- **La Loi :** Les États ne doivent pas mener de cyberopérations qui violent la souveraineté d'un autre État (ex: en causant des dommages importants à une infrastructure critique).
-- **Application :** L'attaque par rançongiciel a causé des dommages physiques et économiques à un opérateur d'infrastructure critique sur le territoire de l'UE. C'est une violation de la souveraineté de l'État cible.
+## 2. Principes potentiellement pertinents
 
-### B. Non-Intervention (Charte de l'ONU & Règle 66 de Tallinn)
-- **La Loi :** Les États ne doivent pas intervenir dans les affaires internes d'un autre État.
-- **Application :** En attaquant le réseau électrique, l'État attaquant a tenté de contraindre l'État cible à modifier sa politique étrangère (annulation des sanctions).
+### A. Souveraineté
+- **Question juridique :** la question de savoir si une cyberopération viole la souveraineté d'un autre État demeure controversée sur certains aspects, notamment le seuil et les circonstances dans lesquelles les effets ou l'ingérence sont suffisants.
+- **Application au scénario :** une perturbation grave d'une infrastructure électrique peut soulever des questions de souveraineté. La conclusion dépend de la nature, de l'ampleur et des effets de l'opération, de la position de l'État concerné et des preuves reliant le comportement à un État.
 
-### C. Diligence Requise (Règle 6 de Tallinn)
-- **La Loi :** Un État ne doit pas sciemment permettre que son territoire soit utilisé pour des cyberopérations affectant d'autres États.
-- **Application :** L'État attaquant a permis que son infrastructure de renseignement militaire soit utilisée pour l'attaque.
+### B. Non-intervention
+- **Critère juridique :** l'interdiction de l'intervention concerne l'ingérence coercitive dans des matières qu'un État est libre de déterminer (domaine réservé). Toute tentative d'influence ou activité cyber malveillante ne satisfait pas nécessairement à ce critère.
+- **Application au scénario :** une tentative démontrée de contraindre un État à modifier sa politique étrangère pourrait être pertinente, mais le caractère coercitif, l'intention, les effets et l'attribution étatique devraient être établis.
 
-## 3. Est-ce une "Attaque Armée" ? (Article 51, Charte de l'ONU)
-La question juridique critique : Cette attaque déclenche-t-elle le droit à la légitime défense (Article 51) ?
-- **Échelle et Effets :** L'attaque a causé 48 heures de coupures de courant et a potentiellement mis des vies en danger.
-- **Évaluation Juridique :** Si les effets sont équivalents à une attaque armée cinétique (ex: détruire une centrale électrique avec une bombe), l'État cible peut invoquer le droit à la légitime défense. Cependant, la plupart des États préfèrent utiliser des **contre-mesures** plutôt que la force militaire.
+### C. Diligence requise
+- **Question juridique :** la portée et le statut d'une obligation générale de diligence requise en droit international dans le cyberespace demeurent débattus. La règle 6 du Manuel de Tallinn exprime une position d'experts et ne constitue pas, à elle seule, du droit contraignant.
+- **Application au scénario :** la preuve qu'une infrastructure située sur le territoire d'un État a été utilisée ne suffit pas à conclure que cet État a sciemment permis l'opération ou violé une obligation internationale.
 
+## 3. Recours à la force et légitime défense (articles 2, paragraphe 4, et 51 de la Charte des Nations Unies)
+Une cyberopération peut constituer un recours à la force et, dans des circonstances suffisamment graves, une attaque armée, selon son ampleur et ses effets. Une interruption prolongée de l'alimentation électrique constitue un élément pertinent, mais ne détermine pas automatiquement la qualification juridique.
+
+Toute invocation de la légitime défense exige une analyse circonstanciée de l'attribution, de la gravité, de la nécessité et de la proportionnalité, ainsi que des conditions applicables en droit international. Les contre-mesures sont également soumises à des conditions juridiques, notamment l'attribution, une demande préalable de mise en conformité lorsque cela est requis, leur finalité et leur proportionnalité ; elles ne constituent pas une autorisation générale de représailles.
+
+## 4. Méthode d'évaluation
+Le rapport doit identifier la règle applicable, les preuves relatives à chaque élément, les éléments contraires, les incertitudes et les interprétations juridiques concurrentes. Ne pas affirmer qu'il y a eu violation de la souveraineté, du principe de non-intervention ou d'une obligation de diligence requise sans que les faits établis et une analyse juridique motivée étayent les éléments requis.
