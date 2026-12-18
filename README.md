@@ -1,5 +1,9 @@
 ﻿# Lab 10: Cyber Diplomacy and Incident Attribution
 
+[English](#english-version) | [Français](#french-version)
+
+<a id="english-version"></a>
+
 English Version (Scroll down for French Version)
 
 ## Business Problem
@@ -25,6 +29,7 @@ A critical infrastructure operator in a European Union member state suffers a de
 
 <br>
 
+<a id="french-version"></a>
 # Lab 10 : Cyberdiplomatie et Attribution d'Incidents
 
 ## Le Problème Métier
