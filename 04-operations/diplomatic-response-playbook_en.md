@@ -1,30 +1,30 @@
-﻿[Lire en Français](diplomatic-response-playbook_fr.md) | English Version
+[Lire en Français](diplomatic-response-playbook_fr.md) | English Version
 
 # Diplomatic Response Playbook
 
-## 1. The EU Cyber Diplomacy Toolbox
-The European Union has a specific framework for responding to malicious cyber activities: the **Cyber Diplomacy Toolbox (CDT)**. It provides a menu of options ranging from diplomatic démarches to restrictive measures (sanctions).
+## 1. Purpose and decision boundary
+The EU Cyber Diplomacy Toolbox provides a framework for coordinated responses to malicious cyber activities. It is not an automatic escalation ladder and does not itself establish attribution, legal responsibility or authority to impose a particular measure. Responses must be selected by competent political authorities on the basis of verified facts, legal advice, proportionality and coordination with relevant partners.
 
-## 2. The Response Phases
+## 2. Assessment before response
+- Establish what is known, what remains uncertain and the confidence level of each material assessment.
+- Distinguish technical attribution to infrastructure or a cluster from attribution to a state and from legal state responsibility.
+- Assess the applicable international and domestic law, evidence reliability, necessity, proportionality, risks of escalation and possible unintended effects.
+- Preserve sensitive sources and methods; prepare releasable evidence separately from restricted intelligence.
+- Coordinate with affected entities, competent national authorities, EU institutions and allies as appropriate.
 
-### Phase 1: Public Attribution & Condemnation
-- **Action:** The Ministry of Foreign Affairs issues a public statement formally attributing the attack to Country X.
-- **EU Action:** The High Representative of the EU issues a declaration on behalf of all member states condemning the attack.
+## 3. Response options
+Options may include, depending on the facts and competent decision-makers:
+- Private diplomatic démarches and requests for explanation or cessation.
+- Public statements or coordinated attribution, where the evidence and policy assessment support it.
+- Defensive assistance, incident coordination, information sharing and coordinated disruption of infrastructure through lawful channels.
+- Restrictive measures only where the relevant legal regime, listing criteria, evidence, due-process requirements and competent Council or national decision procedures are satisfied.
 
-### Phase 2: Diplomatic Demarches
-- **Action:** The Ambassador of Country X is summoned to the Ministry of Foreign Affairs.
-- **Message:** A formal protest is delivered, demanding an immediate cessation of hostile activities.
+Do not assume that a technical attribution automatically supports sanctions, travel bans or sectoral trade restrictions. The legal basis and decision process for each measure must be assessed separately.
 
-### Phase 3: EU Restrictive Measures (Sanctions)
-Under the EU Cyber Diplomacy Toolbox, the EU can impose targeted sanctions:
-1. **Asset freezes:** Freeze the financial assets of the individuals in Country X's military intelligence unit (APT 44 members).
-2. **Travel bans:** Ban these individuals from entering the EU.
-3. **Sectoral sanctions:** Ban the export of critical technology (e.g., quantum computing, advanced semiconductors) to Country X.
+## 4. Technical response
+- Prioritise defensive remediation, evidence preservation, notification and coordinated action with infrastructure providers and law enforcement.
+- Do not conduct unauthorised access, destructive action or "hack back". A national CERT is not automatically authorised to intrude into third-party systems.
+- Any active technical operation requires explicit legal authority, competent operational ownership, necessity and proportionality review, deconfliction and safeguards against collateral harm.
 
-### Phase 4: Technical Countermeasures
-- **Action:** The national CERT conducts a "hack back" or active defense operation (only if legally authorized under national law) to dismantle the C2 infrastructure.
-- **Alternative (Safer):** Coordinated public disclosure of the APT 44 infrastructure by the EU CERT (CERT-EU) to neutralize their tools globally.
-
-## 3. De-escalation
-Diplomacy requires leaving a door open. A back-channel communication must be established to ensure the situation does not escalate into a kinetic conflict.
-
+## 5. De-escalation and review
+Maintain appropriate diplomatic channels, define objectives and off-ramps, assess retaliation and escalation risks, and review the effect of measures. Record decision authority, legal advice, evidence basis, alternatives considered and review conditions.
