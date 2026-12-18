@@ -1,14 +1,14 @@
-﻿[Lire en Français](attribution-methodology_fr.md) | English Version
+[Lire en Français](attribution-methodology_fr.md) | English Version
 
 # Attribution Methodology
 
 ## 1. The Challenge of Cyber Attribution
-In the physical world, a missile leaves a serial number. In cyberspace, attackers can easily spoof IP addresses, use compromised infrastructure (botnets), and plant false flags (e.g., leaving Russian text in the malware code while actually operating from elsewhere).
+Cyber operations can use spoofed addresses, compromised infrastructure, shared tools and deliberate false flags. An IP address, malware family or infrastructure overlap is not sufficient on its own to identify an operator or establish state responsibility.
 
-Therefore, attribution cannot rely on a single technical Indicator of Compromise (IOC). It must be based on a convergence of evidence.
+Attribution should be based on converging evidence, assessed with explicit source provenance, reliability, alternative hypotheses and uncertainty.
 
-## 2. The Admiralty Code (NATO Standard)
-To communicate confidence levels to diplomats and military leaders, we use the Admiralty Code, which grades both the **Source** and the **Information**:
+## 2. The Admiralty Code
+The Admiralty Code is a structured way to communicate source reliability and information credibility. It uses two separate ratings:
 
 ### Source Reliability (A to F)
 - **A:** Completely reliable
@@ -26,13 +26,13 @@ To communicate confidence levels to diplomats and military leaders, we use the A
 - **5:** Improbable
 - **6:** Truth cannot be judged
 
-## 3. The Four Pillars of Technical Attribution
-We build our attribution report using four distinct technical pillars:
-1. **Infrastructure:** Analyzing the Command and Control (C2) servers. Are they hosted on bulletproof hosting frequently used by a specific state actor?
-2. **Malware Code:** Analyzing the code. Are there unique coding styles, specific encryption methods, or compiler artifacts that match known malware families?
-3. **Tactics, Techniques, and Procedures (TTPs):** How did they attack? (MITRE ATT&CK mapping). Does this match the historical playbook of APT 44?
-4. **Operational Security (OPSEC) Failures:** Did the attackers make a mistake? (e.g., logging into a personal email from the C2 server).
+A rating such as B2 is one structured source/information assessment; it is not a universal or legally prescribed threshold for "high-confidence" attribution.
 
-## 4. The Confidence Threshold
-For the Ministry of Foreign Affairs to issue a public attribution and impose sanctions, the technical evidence must reach **High Confidence**. This means the Admiralty Code must be at least **B2** (Usually reliable source, probably true, confirmed by multiple sources).
+## 3. Evidence Categories
+1. **Infrastructure:** Hosting, domains, certificates, operational overlaps and evidence of compromise. Shared or compromised infrastructure must not be treated as proof of common control.
+2. **Malware and tooling:** Code similarities, build artefacts and distinctive implementation patterns, with attention to reuse and deliberate imitation.
+3. **Tactics, techniques and procedures:** Compare observed behaviour with documented activity while accounting for imitation, evolution and incomplete visibility.
+4. **Operational security and intelligence:** Assess mistakes, access patterns and non-technical intelligence only where provenance and reliability can be explained.
 
+## 4. Confidence and Decision-Making
+Do not set a fixed Admiralty-code threshold as a substitute for analytic judgment. State the confidence level, evidence supporting it, evidence against it, alternative explanations and key gaps. Public attribution, sanctions and other state responses are political and legal decisions that require a broader assessment, including intelligence, legal advice, allied coordination and proportionality.
