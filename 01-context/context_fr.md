@@ -1,20 +1,23 @@
-﻿[Read in English](context_en.md) | Version Française
+[Read in English](context_en.md) | Version Française
 
-# Contexte : La Crise de l'Attribution
+# Contexte : La crise de l'attribution
 
-## Le Scénario
-Date : Octobre 2027. 
-Cible : NordEnergie, le principal opérateur de réseau électrique d'un pays d'Europe du Nord.
-Impact : 48 heures de coupures de courant tournantes. Les services d'urgence sont submergés. La demande de rançon s'élève à 50 millions d'euros.
+## Scénario fictif
+**Date :** octobre 2027  
+**Cible :** NordEnergie, opérateur fictif d'un réseau électrique dans un État d'Europe du Nord.  
+**Impact rapporté :** perturbation prolongée de l'approvisionnement électrique. Le scénario comprend une demande de rançon fictive.
 
-## La Dimension Géopolitique
-L'enquête technique pointe vers le "Groupe APT 44" (nom fictif), connu pour être un proxy d'un État-nation étranger spécifique. L'attaque était probablement une riposte aux récentes sanctions imposées par l'UE.
+L'exercice suppose que les enquêteurs ont identifié des infrastructures et des artefacts malveillants associés à un groupe fictif appelé « APT Group 44 ». Un éventuel lien avec un État étranger et un possible motif de représailles sont des hypothèses à examiner, et non des faits établis. D'autres explications doivent rester ouvertes tant que les preuves ne permettent pas de les confirmer ou de les écarter, notamment une activité criminelle, l'utilisation d'infrastructures tierces compromises ou une opération sous faux pavillon.
 
-## Le Problème
-Le Ministère des Affaires Étrangères ne peut pas agir uniquement sur la parole de l'équipe IT de l'entreprise privée. Il a besoin d'un rapport d'attribution formel qui applique les normes de preuve les plus élevées. Il doit également savoir quelles lois internationales ont été violées et quelles options diplomatiques (sanctions, expulsions, contre-mesures cyber) sont légalement disponibles.
+## Dimension géopolitique
+Le ministère des Affaires étrangères a besoin d'une évaluation fondée sur les preuves avant d'envisager une attribution publique ou une réponse diplomatique. Des indicateurs techniques ne suffisent pas à établir la responsabilité d'un État. L'analyse doit distinguer les faits observés, les appréciations analytiques, la fiabilité des sources, le niveau de confiance, les hypothèses alternatives et les lacunes non résolues.
 
-## Critères de Succès
-1. **Du Technique au Géopolitique :** Un rapport qui explique les preuves techniques (hashes de malware, infrastructure) et évalue le niveau de confiance de l'attribution.
-2. **Précision Juridique :** Un mappage clair de l'attaque à la Charte des Nations Unies, au Droit International Humanitaire et au Manuel de Tallinn.
-3. **Politique Actionnable :** Un playbook diplomatique qui décrit les étapes de la Réponse Diplomatique Conjointe de l'UE.
+## Problématique
+L'exercice étudie la manière dont les preuves techniques peuvent éclairer une analyse diplomatique et juridique. Il ne présume ni qu'un État particulier est à l'origine de l'opération ni qu'une règle précise du droit international a nécessairement été violée.
 
+## Critères de réussite
+1. **Du technique au géopolitique :** expliquer les preuves, leur provenance et leurs limites, puis évaluer le niveau de confiance de l'attribution sans considérer un indicateur isolé comme décisif.
+2. **Précision juridique :** analyser les principes potentiellement pertinents de la Charte des Nations Unies et du droit international, en utilisant le Manuel de Tallinn 2.0 comme étude d'experts non contraignante et non comme source de droit obligatoire.
+3. **Politique opérationnelle :** présenter des options diplomatiques proportionnées et les points de décision, notamment la coordination au moyen des mécanismes pertinents de l'Union européenne.
+
+Il s'agit d'un exercice d'analyse fictif, et non d'une accusation factuelle visant un État ou un opérateur réel.
