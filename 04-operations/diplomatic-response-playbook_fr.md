@@ -1,30 +1,30 @@
-﻿[Read in English](diplomatic-response-playbook_en.md) | Version Française
+[Read in English](diplomatic-response-playbook_en.md) | Version Française
 
-# Playbook de Réponse Diplomatique
+# Playbook de réponse diplomatique
 
-## 1. La Boîte à Outils de Cyberdiplomatie de l'UE
-L'Union européenne dispose d'un cadre spécifique pour répondre aux activités cyber malveillantes : la **Boîte à Outils de Cyberdiplomatie (CDT)**. Elle propose un éventail d'options allant des démarches diplomatiques aux mesures restrictives (sanctions).
+## 1. Objet et limites de décision
+La Boîte à outils de cyberdiplomatie de l'UE fournit un cadre de réponses coordonnées aux activités cyber malveillantes. Elle ne constitue pas une échelle automatique d'escalade et n'établit à elle seule ni attribution, ni responsabilité juridique, ni compétence pour imposer une mesure déterminée. Les réponses doivent être choisies par les autorités politiques compétentes sur la base de faits vérifiés, d'un avis juridique, de la proportionnalité et de la coordination avec les partenaires concernés.
 
-## 2. Les Phases de Réponse
+## 2. Évaluation préalable à la réponse
+- Établir les faits connus, les incertitudes restantes et le niveau de confiance de chaque appréciation importante.
+- Distinguer l'attribution technique à une infrastructure ou à un cluster, l'attribution à un État et la responsabilité juridique de cet État.
+- Évaluer le droit international et national applicable, la fiabilité des preuves, la nécessité, la proportionnalité, les risques d'escalade et les effets involontaires possibles.
+- Protéger les sources et méthodes sensibles ; préparer séparément les éléments pouvant être rendus publics et le renseignement à diffusion restreinte.
+- Coordonner avec les entités affectées, les autorités nationales compétentes, les institutions de l'UE et les alliés selon le cas.
 
-### Phase 1 : Attribution Publique et Condamnation
-- **Action :** Le Ministère des Affaires Étrangères publie une déclaration publique attribuant formellement l'attaque au Pays X.
-- **Action UE :** Le Haut Représentant de l'UE publie une déclaration au nom de tous les États membres condamnant l'attaque.
+## 3. Options de réponse
+Selon les faits et les décideurs compétents, les options peuvent inclure :
+- Démarches diplomatiques privées et demandes d'explication ou de cessation.
+- Déclarations publiques ou attribution coordonnée lorsque les preuves et l'évaluation politique le permettent.
+- Assistance défensive, coordination des incidents, partage d'informations et neutralisation coordonnée d'infrastructures par des voies licites.
+- Mesures restrictives uniquement lorsque le régime juridique pertinent, les critères d'inscription, les preuves, les garanties procédurales et les procédures de décision du Conseil ou des autorités nationales compétentes sont satisfaits.
 
-### Phase 2 : Démarches Diplomatiques
-- **Action :** L'Ambassadeur du Pays X est convoqué au Ministère des Affaires Étrangères.
-- **Message :** Une protestation formelle est délivrée, exigeant la cessation immédiate des activités hostiles.
+Ne pas supposer qu'une attribution technique justifie automatiquement des sanctions, interdictions de voyager ou restrictions commerciales sectorielles. Le fondement juridique et le processus de décision de chaque mesure doivent être évalués séparément.
 
-### Phase 3 : Mesures Restrictives de l'UE (Sanctions)
-En vertu de la Boîte à Outils de Cyberdiplomatie de l'UE, l'UE peut imposer des sanctions ciblées :
-1. **Gel des avoirs :** Geler les actifs financiers des individus de l'unité de renseignement militaire du Pays X (membres de l'APT 44).
-2. **Interdictions de voyage :** Interdire à ces individus d'entrer dans l'UE.
-3. **Sanctions sectorielles :** Interdire l'exportation de technologies critiques (ex: informatique quantique, semi-conducteurs avancés) vers le Pays X.
+## 4. Réponse technique
+- Privilégier la remédiation défensive, la préservation des preuves, les notifications et la coordination licite avec les fournisseurs d'infrastructure et les forces de l'ordre.
+- Ne pas effectuer d'accès non autorisé, d'action destructive ou de « hack back ». Un CERT national n'est pas automatiquement autorisé à s'introduire dans des systèmes tiers.
+- Toute opération technique active exige une autorisation juridique explicite, un responsable opérationnel compétent, une analyse de nécessité et de proportionnalité, une déconfliction et des garanties contre les dommages collatéraux.
 
-### Phase 4 : Contre-mesures Techniques
-- **Action :** Le CERT national mène une opération de "hack back" ou de défense active (uniquement si autorisé légalement par le droit national) pour démanteler l'infrastructure C2.
-- **Alternative (Plus sûre) :** Divulgation publique coordonnée de l'infrastructure de l'APT 44 par le CERT-EU pour neutraliser leurs outils à l'échelle mondiale.
-
-## 3. Désescalade
-La diplomatie exige de laisser une porte ouverte. Un canal de communication officieux doit être établi pour s'assurer que la situation ne dégénère pas en conflit cinétique.
-
+## 5. Désescalade et réexamen
+Maintenir des canaux diplomatiques appropriés, définir des objectifs et des voies de désescalade, évaluer les risques de représailles et d'escalade, et examiner les effets des mesures. Consigner l'autorité décisionnaire, l'avis juridique, le fondement probatoire, les options examinées et les conditions de réexamen.
