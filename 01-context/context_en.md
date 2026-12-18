@@ -1,20 +1,23 @@
-﻿[Lire en Français](context_fr.md) | English Version
+[Lire en Français](context_fr.md) | English Version
 
 # Context: The Attribution Crisis
 
-## The Scenario
-Date: October 2027. 
-Target: NordEnergie, the primary power grid operator in a Northern European country.
-Impact: 48 hours of rolling blackouts. Emergency services are overwhelmed. The ransom demand is €50 million.
+## Scenario (Fictional)
+**Date:** October 2027  
+**Target:** NordEnergie, a fictional electricity-grid operator in a Northern European state.  
+**Reported impact:** A prolonged disruption affecting electricity supply. The scenario includes a fictional ransom demand.
+
+The exercise assumes that investigators have identified infrastructure and malware artefacts associated with a fictional cluster called "APT Group 44". A possible relationship with a foreign state and a possible retaliatory motive are hypotheses to be tested, not established facts. Alternative explanations—including criminal activity, compromised third-party infrastructure and deliberate false-flag activity—must remain open until evidence supports or rules them out.
 
 ## The Geopolitical Dimension
-The technical investigation points to "Advanced Persistent Threat Group 44" (a fictional name), which is known to be a proxy for a specific foreign nation-state. The attack was likely a retaliation for recent sanctions imposed by the EU.
+The Ministry of Foreign Affairs needs an evidence-based assessment before considering a public attribution or diplomatic response. Technical indicators alone do not establish state responsibility. The assessment must distinguish observed facts, analytic judgments, source reliability, confidence, alternative hypotheses and unresolved gaps.
 
 ## The Problem
-The Ministry of Foreign Affairs cannot act solely on the word of the private company's IT team. They need a formal attribution report that applies the highest standards of evidence. They also need to know what international laws were violated and what diplomatic options (sanctions, expulsions, cyber countermeasures) are legally available.
+The exercise examines how technical evidence can inform a diplomatic and legal assessment. It does not assume that a particular state committed the operation or that a specific rule of international law has necessarily been breached.
 
 ## Success Criteria
-1. **Technical to Geopolitical:** A report that explains the technical evidence (malware hashes, infrastructure) and assesses the confidence level of the attribution.
-2. **Legal Precision:** A clear mapping of the attack to the UN Charter, International Humanitarian Law, and the Tallinn Manual.
-3. **Actionable Policy:** A diplomatic playbook that outlines the steps for the EU Joint Diplomatic Response.
+1. **Technical to Geopolitical:** Explain the evidence, its provenance and limitations, and assess attribution confidence without treating any single indicator as conclusive.
+2. **Legal Precision:** Analyse potentially relevant principles under the UN Charter and international law, using the Tallinn Manual 2.0 as a non-binding expert study rather than a source of binding law.
+3. **Actionable Policy:** Present proportionate diplomatic options and decision points, including coordination through relevant EU mechanisms.
 
+This is a fictional analytical exercise, not a factual allegation about a state or real-world operator.
