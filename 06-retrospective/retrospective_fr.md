@@ -14,3 +14,6 @@
 - **Escalade :** Toute réponse diplomatique (sanctions, expulsions) comporte un risque de représailles. Le playbook doit inclure une stratégie claire de désescalade.
 - **Faux Drapeaux :** Même avec une confiance élevée, il y a toujours un petit risque que les preuves aient été plantées par un tiers pour piéger le Pays X. Le Code de l'Amirauté aide à atténuer cela, mais il n'atteint jamais 100 % de certitude.
 
+## Note sur les preuves et l'interprétation
+
+Le Code de l'Amirauté structure l'évaluation des sources et des informations ; il n'établit pas l'attribution à un État et ne fournit aucun seuil juridique pour les sanctions. Le rapport technique fictif contient des preuves inventées et ne doit pas être présenté comme du renseignement. Toute attribution étatique ou mesure restrictive exige des corroborations indépendantes et une évaluation juridique et politique distincte.
