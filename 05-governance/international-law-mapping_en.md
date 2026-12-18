@@ -1,27 +1,30 @@
-﻿[Lire en Français](international-law-mapping_fr.md) | English Version
+[Lire en Français](international-law-mapping_fr.md) | English Version
 
-# International Law Mapping: Operation Blackout
+# International Law Analysis: Operation Blackout (Fictional Case)
 
-## 1. The Legal Framework
-When a state-sponsored cyber operation occurs, international law applies. The two most relevant frameworks are the UN Charter and the Tallinn Manual 2.0 (a comprehensive study on how international law applies to cyber operations).
+## 1. Legal Framework
+International law applies to state conduct in cyberspace. The UN Charter is binding on its States Parties. The Tallinn Manual 2.0 is a non-binding expert study that analyses how existing international law may apply to cyber operations; it is not a treaty or an authoritative judicial decision.
 
-## 2. Violations of International Law
-The attack on NordEnergie violates several principles:
+Any legal assessment depends on reliable facts, attribution and the applicable legal test. The scenario does not establish state responsibility.
 
-### A. Sovereignty (UN Charter & Tallinn Rule 4)
-- **The Law:** States must not conduct cyber operations that violate the sovereignty of another state (e.g., by causing significant damage to critical infrastructure).
-- **Application:** The ransomware attack caused physical and economic damage to a critical infrastructure operator within EU territory. This is a violation of the target state's sovereignty.
+## 2. Potentially Relevant Principles
 
-### B. Non-Intervention (UN Charter & Tallinn Rule 66)
-- **The Law:** States must not intervene in the internal affairs of another state.
-- **Application:** By attacking the power grid, the attacking state attempted to coerce the target state into changing its foreign policy (reversing sanctions).
+### A. Sovereignty
+- **Legal issue:** Whether a cyber operation violates another state's sovereignty remains contested in some respects, including the threshold and the circumstances in which effects or interference are sufficient.
+- **Application to the scenario:** A serious disruption of electricity infrastructure may raise sovereignty concerns. The conclusion depends on the nature, scale and effects of the operation, the affected state's position and the evidence linking the conduct to a state.
 
-### C. Due Diligence (Tallinn Rule 6)
-- **The Law:** A state must not knowingly allow its territory to be used for cyber operations that affect other states.
-- **Application:** The attacking state allowed its military intelligence infrastructure to be used for the attack.
+### B. Non-Intervention
+- **Legal test:** The prohibition on intervention concerns coercive interference in matters a state is entitled to decide freely (domaine réservé). Not every influence operation or harmful cyber activity meets this test.
+- **Application to the scenario:** A demonstrated attempt to compel a change in foreign policy could be relevant, but the coercive character, intent, effects and state attribution would need to be established.
 
-## 3. Is it an "Armed Attack"? (Article 51, UN Charter)
-The critical legal question: Does this attack trigger the right to self-defense (Article 51)?
-- **Scale and Effects:** The attack caused 48 hours of blackouts and potentially risked lives. 
-- **Legal Assessment:** If the effects are equivalent to a kinetic armed attack (e.g., destroying a power plant with a bomb), the target state may invoke the right to self-defense. However, most states prefer to use **countermeasures** rather than military force.
+### C. Due Diligence
+- **Legal issue:** The scope and status of a general international-law due-diligence obligation in cyberspace remain debated. Tallinn Manual Rule 6 is an expert position, not binding law by itself.
+- **Application to the scenario:** Evidence that infrastructure in a state was used is not enough to conclude that the territorial state knowingly permitted the operation or breached an international obligation.
 
+## 3. Use of Force and Self-Defence (UN Charter Article 2(4) and Article 51)
+A cyber operation may amount to a use of force, and in sufficiently grave circumstances an armed attack, depending on its scale and effects. A prolonged power disruption is relevant evidence but does not automatically settle the legal classification.
+
+Any invocation of self-defence requires a fact-specific assessment of attribution, gravity, necessity and proportionality, together with the applicable requirements of international law. Countermeasures are also subject to legal conditions, including attribution, a prior call for compliance where required, purpose and proportionality; they are not a general licence for retaliation.
+
+## 4. Assessment Standard
+The report should identify the applicable rule, the evidence for each element, contrary evidence, uncertainty and competing legal views. Do not state that sovereignty, non-intervention or due diligence has been violated unless the legal elements are supported by the established facts and a reasoned legal assessment.
