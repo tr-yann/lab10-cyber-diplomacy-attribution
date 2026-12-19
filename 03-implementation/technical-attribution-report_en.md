@@ -9,7 +9,7 @@
 **Subject:** Illustrative assessment of a ransomware incident affecting fictional utility NordEnergie
 
 ## 1. Executive summary
-The exercise considers whether a hypothetical cluster, labelled **Cluster Example-01**, may be associated with the fictional incident. The available training material is deliberately insufficient to establish attribution. No confidence judgment about a real actor or state is made.
+The exercise considers whether a hypothetical cluster, labelled **Cluster Example-01**, may be associated with the fictional incident. The available training material is deliberately insufficient to establish attribution. The evidence presented does not, by itself, establish responsibility for the incident. No confidence judgment about a real actor or state is made.
 
 ## 2. Evidence assessment framework
 
