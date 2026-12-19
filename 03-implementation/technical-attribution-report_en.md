@@ -2,7 +2,7 @@
 
 # Technical Attribution Report: Operation Blackout
 
-> Fictional training exercise. All entities and events are invented. No real threat actor, state, victim, infrastructure or malware sample is attributed. This document contains no operational indicators and is not an intelligence product.
+> **Fictional exercise.** All entities and events are invented. No real threat actor, state, victim, infrastructure or malware sample is attributed. This document contains no operational indicators and is not an intelligence product.
 
 **Handling:** FICTIONAL TRAINING SCENARIO — UNCLASSIFIED  
 **Date:** 15 October 2027  
