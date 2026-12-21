@@ -7,7 +7,7 @@
 English Version (Scroll down for French Version)
 
 ## Business Problem
-A critical infrastructure operator in a European Union member state suffers a devastating ransomware attack that disrupts the national power grid. The technical investigation suggests state-sponsored involvement. The national government and the EU need to attribute the attack, apply international law, and formulate a diplomatic response.
+This fictional training scenario concerns a critical infrastructure operator in an EU member state facing a ransomware incident that disrupts the national power grid. The simulated technical investigation raises a hypothesis of state-sponsored involvement. The exercise examines how national authorities and the EU might assess attribution, international law and possible diplomatic responses; it does not assert a real incident or actual state responsibility.
 
 ## Key Features
 - **Attribution Methodology:** Moving from technical Indicators of Compromise (IOCs) to geopolitical attribution (using the Admiralty Code).
@@ -33,7 +33,7 @@ A critical infrastructure operator in a European Union member state suffers a de
 # Lab 10 : Cyberdiplomatie et Attribution d'Incidents
 
 ## Le Problème Métier
-Un opérateur d'infrastructure critique dans un État membre de l'Union européenne subit une attaque par rançongiciel dévastatrice qui perturbe le réseau électrique national. L'enquête technique suggère une implication parrainée par un État. Le gouvernement national et l'UE doivent attribuer l'attaque, appliquer le droit international et formuler une réponse diplomatique.
+Ce scénario pédagogique fictif porte sur un opérateur d’infrastructure critique d’un État membre de l’UE confronté à un incident de rançongiciel qui perturbe le réseau électrique national. L’enquête technique simulée soulève l’hypothèse d’une implication étatique. L’exercice examine comment les autorités nationales et l’UE pourraient évaluer l’attribution, le droit international et d’éventuelles réponses diplomatiques ; il ne décrit aucun incident réel ni aucune responsabilité étatique établie.
 
 ## Fonctionnalités Clés
 - **Méthodologie d'Attribution :** Passer des Indicateurs de Compromission (IOC) techniques à l'attribution géopolitique (en utilisant le Code de l'Amirauté).

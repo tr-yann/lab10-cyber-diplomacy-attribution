@@ -3,8 +3,8 @@
 # Retour d'Expérience : Lab 10
 
 ## Ce qui a bien fonctionné
-- **Le Code de l'Amirauté :** L'utilisation d'une norme de renseignement reconnue (Source A-F, Information 1-6) a donné une crédibilité immédiate au rapport technique. Cela a fait passer la conversation de "nous pensons que c'était eux" à "nous évaluons avec une confiance élevée sur la base de sources confirmées".
-- **Précision Juridique :** Le mappage de l'attaque aux règles spécifiques du Manuel de Tallinn et à la Charte de l'ONU a fourni aux diplomates la justification juridique exacte dont ils avaient besoin pour imposer des sanctions sans risquer une escalade vers un conflit armé.
+- **Le Code de l’Amirauté :** L’utilisation d’un cadre reconnu d’évaluation des sources et des informations rend plus explicites les hypothèses de confiance du rapport simulé. Ce cadre structure la fiabilité des sources et la crédibilité des informations ; il ne confirme pas à lui seul les faits sous-jacents et n’établit pas l’attribution étatique.
+- **Analyse juridique :** La mise en correspondance du scénario fictif avec certains développements du Manuel de Tallinn et certaines dispositions de la Charte des Nations Unies fournit un point de départ structuré à l’analyse juridique. Elle ne crée pas de base juridique automatique pour des sanctions et n’élimine pas le risque d’escalade ; les conseillers juridiques et autorités politiques compétents doivent évaluer les faits, le droit applicable, les preuves et la proportionnalité.
 
 ## Ce que je ferais différemment
 - **Attribution Publique vs. Privée :** En réalité, le gouvernement pourrait choisir d'attribuer l'attaque publiquement tout en gardant les preuves techniques les plus sensibles secrètes. J'ajouterais une section sur la "Déclassification des Preuves" et sur la manière de partager les IOCs avec les alliés (comme l'OTAN ou l'UE) tout en protégeant les sources de renseignement nationales.

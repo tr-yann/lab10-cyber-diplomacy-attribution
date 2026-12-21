@@ -3,8 +3,8 @@
 # Retrospective: Lab 10
 
 ## What Worked Well
-- **The Admiralty Code:** Using a recognized intelligence grading standard (Source A-F, Information 1-6) gave the technical report immediate credibility. It moved the conversation away from "we think it was them" to "we assess with high confidence based on confirmed sources."
-- **Legal Precision:** Mapping the attack to specific Tallinn Manual rules and the UN Charter provided the diplomats with the exact legal justification they needed to impose sanctions without risking an escalation into armed conflict.
+- **The Admiralty Code:** Using a recognized source-and-information grading framework made the simulated report's confidence assumptions more explicit. The grading system structures source reliability and information credibility; it does not independently confirm the underlying facts or establish state attribution.
+- **Legal analysis:** Mapping the fictional scenario to selected Tallinn Manual discussions and UN Charter provisions provides a structured starting point for legal analysis. It does not create an automatic legal basis for sanctions or eliminate escalation risk; competent legal advisers and political authorities must assess the facts, applicable law, evidence and proportionality.
 
 ## What I Would Do Differently
 - **Public vs. Private Attribution:** In reality, the government might choose to attribute the attack publicly but keep the most sensitive technical evidence secret. I would add a section on "Declassifying Evidence" and how to share IOCs with allies (like NATO or the EU) while protecting national intelligence sources.
