@@ -7,7 +7,7 @@
 **Target:** NordEnergie, a fictional electricity-grid operator in a Northern European state.  
 **Reported impact:** A prolonged disruption affecting electricity supply. The scenario includes a fictional ransom demand.
 
-The exercise assumes that investigators have identified infrastructure and malware artefacts associated with a fictional cluster called "APT Group 44". A possible relationship with a foreign state and a possible retaliatory motive are hypotheses to be tested, not established facts. Alternative explanations—including criminal activity, compromised third-party infrastructure and deliberate false-flag activity—must remain open until evidence supports or rules them out.
+The exercise assumes that investigators have identified infrastructure and malware artefacts associated with a fictional cluster called "APT Group 44". A possible relationship with a foreign state and a possible retaliatory motive are hypotheses to be tested, not established facts. Alternative explanations-including criminal activity, compromised third-party infrastructure and deliberate false-flag activity-must remain open until evidence supports or rules them out.
 
 ## The Geopolitical Dimension
 The Ministry of Foreign Affairs needs an evidence-based assessment before considering a public attribution or diplomatic response. Technical indicators alone do not establish state responsibility. The assessment must distinguish observed facts, analytic judgments, source reliability, confidence, alternative hypotheses and unresolved gaps.
