@@ -4,7 +4,7 @@
 
 > Exercice fictif de formation. Toutes les entités et tous les événements sont inventés. Aucun acteur de menace, État, victime, infrastructure ou échantillon de logiciel malveillant réel n'est attribué. Ce document ne contient aucun indicateur opérationnel et ne constitue pas un produit de renseignement.
 
-**Diffusion :** SCÉNARIO FICTIF DE FORMATION — NON CLASSIFIÉ  
+**Diffusion :** SCÉNARIO FICTIF DE FORMATION - NON CLASSIFIÉ  
 **Date :** 15 octobre 2027  
 **Objet :** Évaluation illustrative d'un incident de rançongiciel affectant l'entreprise fictive NordEnergie
 
