@@ -19,3 +19,14 @@ Les revendications de niveau supérieur exigent des groupes de sources indépend
 Le moteur ne calcule volontairement aucun score de confiance, n'identifie aucun acteur et ne détermine aucune responsabilité étatique. Un dossier complet devient uniquement admissible à une revue analytique humaine ou, pour les niveaux supérieurs, à une revue juridique et politique. Les décisions de confinement technique doivent rester distinctes des décisions d'attribution publique.
 
 Les scores de fiabilité et de pertinence sont des appréciations structurées d'analystes, et non des probabilités calibrées. L'indépendance des sources doit être évaluée sur le fond ; plusieurs URL ou rapports peuvent provenir d'une même source initiale. L'outil ne peut vérifier ni l'authenticité des sources ni la suffisance juridique.
+
+
+## Claim-level evidence thresholds / Seuils de preuve par niveau de revendication
+
+### English
+
+Every evidence item must fall on or before the declared evidence cut-off date. An infrastructure-link claim requires at least two independent source groups and an infrastructure evidence item. Actor-cluster claims require at least two independent source groups and explicit competing hypotheses. State-sponsorship and public-attribution claims require at least three independent source groups, intelligence reporting, legal review and a recorded dissenting assessment. Public attribution additionally requires a reference to an authorised policy decision. These are minimum record-completeness gates, not legal or analytic sufficiency thresholds.
+
+### Français
+
+Chaque élément de preuve doit être antérieur ou égal à la date limite de preuve déclarée. Une revendication de lien d'infrastructure exige au moins deux groupes de sources indépendants et un élément relatif à l'infrastructure. Le regroupement d'acteurs exige au moins deux groupes indépendants et des hypothèses concurrentes explicites. Les revendications de parrainage étatique et d'attribution publique exigent au moins trois groupes indépendants, des éléments de renseignement, une revue juridique et une évaluation contradictoire consignée. L'attribution publique exige en outre une référence à une décision politique autorisée. Il s'agit de seuils minimaux d'exhaustivité documentaire, et non de seuils suffisants sur le plan juridique ou analytique.
