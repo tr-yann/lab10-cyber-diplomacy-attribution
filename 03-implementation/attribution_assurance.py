@@ -37,7 +37,10 @@ def assess_attribution_record(record: dict[str, Any]) -> dict[str, Any]:
     evidence = record.get("evidence")
     if not isinstance(evidence, list):
         raise ValueError("evidence must be a list.")
+    cutoff = datetime.fromisoformat(record["evidence_cutoff"].replace("Z", "+00:00"))
     gaps: list[str] = []
+    if not evidence:
+        gaps.append("NO_EVIDENCE_ITEMS")
     ids: set[str] = set()
     valid_items = []
     for index, item in enumerate(evidence):
@@ -55,13 +58,15 @@ def assess_attribution_record(record: dict[str, Any]) -> dict[str, Any]:
                 gaps.append(f"{prefix}:MISSING_{field.upper()}")
         if not _timestamp(item.get("collected_at")):
             gaps.append(f"{prefix}:INVALID_TIMESTAMP")
+        elif datetime.fromisoformat(item["collected_at"].replace("Z", "+00:00")) > cutoff:
+            gaps.append(f"{prefix}:AFTER_EVIDENCE_CUTOFF")
         if not isinstance(item.get("integrity_verified"), bool) or not item.get("integrity_verified"):
             gaps.append(f"{prefix}:INTEGRITY_NOT_VERIFIED")
         if not isinstance(item.get("chain_of_custody_reference"), str) or not item["chain_of_custody_reference"].strip():
             gaps.append(f"{prefix}:CHAIN_OF_CUSTODY_MISSING")
-        if item.get("source_type") not in SOURCE_TYPES:
+        if not isinstance(item.get("source_type"), str) or item.get("source_type") not in SOURCE_TYPES:
             gaps.append(f"{prefix}:INVALID_SOURCE_TYPE")
-        if item.get("direction") not in DIRECTIONS:
+        if not isinstance(item.get("direction"), str) or item.get("direction") not in DIRECTIONS:
             gaps.append(f"{prefix}:INVALID_DIRECTION")
         for field in ("source_reliability", "evidence_relevance"):
             value = item.get(field)
@@ -81,7 +86,13 @@ def assess_attribution_record(record: dict[str, Any]) -> dict[str, Any]:
         gaps.append("COMPETING_HYPOTHESES_MISSING")
     if level in {"infrastructure_link", "actor_cluster", "state_sponsorship", "public_attribution"} and len(groups) < 2:
         gaps.append("INSUFFICIENT_INDEPENDENT_SOURCE_GROUPS")
+    if level == "technical_activity" and "technical_artifact" not in source_types:
+        gaps.append("TECHNICAL_ARTIFACT_MISSING")
+    if level == "infrastructure_link" and "infrastructure" not in source_types:
+        gaps.append("INFRASTRUCTURE_EVIDENCE_MISSING")
     if level in {"state_sponsorship", "public_attribution"}:
+        if len(groups) < 3:
+            gaps.append("INSUFFICIENT_INDEPENDENT_SOURCE_GROUPS_FOR_STATE_LEVEL_CLAIM")
         if "intelligence_reporting" not in source_types:
             gaps.append("INTELLIGENCE_CORROBORATION_MISSING")
         if not isinstance(record.get("legal_review_reference"), str) or not record["legal_review_reference"].strip():
