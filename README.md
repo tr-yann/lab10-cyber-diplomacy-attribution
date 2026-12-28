@@ -1,4 +1,4 @@
-﻿# Lab 10: Cyber Diplomacy and Incident Attribution
+# Lab 10: Cyber Diplomacy and Incident Attribution
 
 [English](#english-version) | [Français](#french-version)
 
@@ -17,7 +17,7 @@ This fictional training scenario concerns a critical infrastructure operator in 
 
 ## Advanced implementation / Implémentation avancée
 
-- [Attribution evidence provenance and decision gates (EN/FR)](05-governance/attribution-evidence-assurance_en_fr.md)
+- [Attribution evidence provenance and decision gates (EN/FR)](05-governance/attribution-evidence-assurance.en-fr.md)
 - Deterministic evidence-record validator and tests: `03-implementation/attribution_assurance.py`, `tests/test_attribution_assurance.py`.
 
 ## Repository Structure
@@ -57,13 +57,13 @@ Ce scénario pédagogique fictif porte sur un opérateur d’infrastructure crit
 
 ## OSINT collection governance / Gouvernance de la collecte OSINT
 
-- [BBOT authorised OSINT workflow (EN/FR)](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/blob/main/docs/BBOT_AUTHORISED_OSINT_EN_FR.md)
+- [BBOT authorised OSINT workflow (EN/FR)](https://github.com/tr-yann/lab6-threat-intelligence-pipeline/blob/main/docs/BBOT_AUTHORISED_OSINT.en-fr.md)
 
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
+- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE.en-fr.md)
 
 
 ## Governance and assurance work product / Livrable de gouvernance et d'assurance
 
-- [attribution confidence and diplomatic decision framework (EN/FR)](05-governance/attribution-confidence-and-diplomatic-decision-framework_en_fr.md)
+- [attribution confidence and diplomatic decision framework (EN/FR)](05-governance/attribution-confidence-and-diplomatic-decision-framework.en-fr.md)

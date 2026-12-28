@@ -1,4 +1,4 @@
-[Read in English](international-law-mapping_en.md) | Version Française
+[Read in English](international-law-mapping.en.md) | Version Française
 
 # Analyse du droit international : Opération Blackout (cas fictif)
 
