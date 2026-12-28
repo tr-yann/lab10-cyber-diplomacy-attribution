@@ -100,3 +100,32 @@ def test_rejects_invalid_claim_level_and_timezone():
         assess_attribution_record({"claim_level": [], "hypothesis": "x", "evidence_cutoff": "2026-12-28T10:00:00Z", "evidence": []})
     with pytest.raises(ValueError, match="timezone-aware"):
         assess_attribution_record({**_record(), "evidence_cutoff": "2026-12-28T10:00:00"})
+
+
+def test_evidence_after_cutoff_is_rejected_from_review_gate():
+    record = _record()
+    record["evidence"][0]["collected_at"] = "2026-12-29T09:00:00Z"
+    result = assess_attribution_record(record)
+    assert "evidence[0]:AFTER_EVIDENCE_CUTOFF" in result["evidence_gaps"]
+
+
+def test_infrastructure_claim_requires_infrastructure_source_type():
+    record = _record("infrastructure_link")
+    record["evidence"] = [
+        _evidence("E-1", "source-A", "technical_artifact"),
+        _evidence("E-2", "source-B", "technical_artifact"),
+    ]
+    result = assess_attribution_record(record)
+    assert "INFRASTRUCTURE_EVIDENCE_MISSING" in result["evidence_gaps"]
+
+
+def test_state_level_claim_requires_three_independent_source_groups():
+    record = _record("state_sponsorship")
+    record["evidence"] = [
+        _evidence("E-1", "source-A", "technical_artifact"),
+        _evidence("E-2", "source-B", "infrastructure"),
+    ]
+    record["legal_review_reference"] = "legal-review://case-1"
+    record["dissenting_assessment"] = "Alternative interpretation retained."
+    result = assess_attribution_record(record)
+    assert "INSUFFICIENT_INDEPENDENT_SOURCE_GROUPS_FOR_STATE_LEVEL_CLAIM" in result["evidence_gaps"]
