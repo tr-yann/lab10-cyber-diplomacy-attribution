@@ -1,4 +1,4 @@
-# lab10-cyber-diplomacy-attribution — Dual-door pathway application / Application aux parcours des deux portes
+# lab10-cyber-diplomacy-attribution - Dual-door pathway application / Application aux parcours des deux portes
 
 **Identity / Identité:** A and B co-primary.
 
