@@ -15,6 +15,11 @@ This fictional training scenario concerns a critical infrastructure operator in 
 - **EU Cyber Diplomacy Toolbox:** Applying the EU's Joint Diplomatic Response framework.
 - **Diplomatic Playbook:** A step-by-step guide for the Ministry of Foreign Affairs during a cyber crisis.
 
+## Advanced implementation / Implémentation avancée
+
+- [Attribution evidence provenance and decision gates (EN/FR)](05-governance/attribution-evidence-assurance_en_fr.md)
+- Deterministic evidence-record validator and tests: `03-implementation/attribution_assurance.py`, `tests/test_attribution_assurance.py`.
+
 ## Repository Structure
 - `01-context/`: The geopolitical crisis scenario.
 - `02-architecture/`: The attribution methodology.
